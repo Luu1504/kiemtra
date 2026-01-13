@@ -1,0 +1,49 @@
+.title {
+    background-color: #fde68a;
+    font-family: cursive;
+    color: #92400e ;
+    text-align: center;
+}
+
+.button {
+    background-color: #fed7aa;
+}
+
+body {
+    background-color: #fff7ed;
+    font-family:  #92400e;
+}
+
+.copy {
+    background-color: #78350f;
+    text-align: center;
+    font-family: cursive;
+    color: white    ;
+}
+
+.trasition :hover {
+    background-color: #78350f;
+}
+
+.introduce {
+    font-family: cursive;
+    color: #92400e;
+}
+
+.important {
+    font-family: cursive;
+    color: #92400e;
+}
+
+.trasition {
+    font-family: cursive;
+}
+
+ul{
+    font-family: cursive;
+}
+
+.script {
+    font-family: cursive;
+}
+
